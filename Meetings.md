@@ -2,7 +2,7 @@
 # Sprint1 
 ## asd
 # Sprint2 
-## [OG-Sprint2-1-July13](https://github.com/amrinderpreetsingh/OG-Soen6011summer2023/blob/main/Sprint2/Meetings/OG-Sprint2-1-July13.pdf)
-## [OG-Sprint2-2-July14](https://github.com/amrinderpreetsingh/OG-Soen6011summer2023/blob/main/Sprint2/Meetings/OG-Sprint2-2-July14.pdf)
-## [OG-Sprint2-3-July17](https://github.com/amrinderpreetsingh/OG-Soen6011summer2023/blob/main/Sprint2/Meetings/OG-Sprint2-3-July17.pdf)
-## [OG-Sprint2-4-July18](https://github.com/amrinderpreetsingh/OG-Soen6011summer2023/blob/main/Sprint2/Meetings/OG-Sprint2-4-July18.pdf)
+* ## [OG-Sprint2-1-July13](https://github.com/amrinderpreetsingh/OG-Soen6011summer2023/blob/main/Sprint2/Meetings/OG-Sprint2-1-July13.pdf)
+* ## [OG-Sprint2-2-July14](https://github.com/amrinderpreetsingh/OG-Soen6011summer2023/blob/main/Sprint2/Meetings/OG-Sprint2-2-July14.pdf)
+* ## [OG-Sprint2-3-July17](https://github.com/amrinderpreetsingh/OG-Soen6011summer2023/blob/main/Sprint2/Meetings/OG-Sprint2-3-July17.pdf)
+* ## [OG-Sprint2-4-July18](https://github.com/amrinderpreetsingh/OG-Soen6011summer2023/blob/main/Sprint2/Meetings/OG-Sprint2-4-July18.pdf)
