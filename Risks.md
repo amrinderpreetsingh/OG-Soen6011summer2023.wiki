@@ -34,7 +34,7 @@ By considering these risk events, their potential hazards, and their correspondi
 The following tables present a comprehensive risk management overview for various tasks involved in developing The HireHub. Each table identifies specific risks, their probability and severity levels, and outlines corresponding mitigation strategies to ensure a robust and secure development process.
 
 
-### Task: Create an account/register (For Employee and Student)
+### Task: Create an account/register (For Employee)
 
 | Risk                                 | Description                                              | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
 |--------------------------------------|----------------------------------------------------------|----------------|-------------|----------------------------------------------------------|
@@ -78,7 +78,7 @@ The following tables present a comprehensive risk management overview for variou
 | Discriminatory job offers          | Violation of equal opportunity regulations              | 🟢 Low         | 🔴 High     | Educate employers about inclusive language and policies  |
 
 
-### Task: Create profile
+### Task: Create profile (For Student)
 
 | Risk                                 | Description                                              | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
 |--------------------------------------|----------------------------------------------------------|----------------|-------------|----------------------------------------------------------|
