@@ -27,3 +27,64 @@ The adoption of the Scrum methodology in the HireHub project played a crucial ro
 
 By considering these risk events, their potential hazards, and their corresponding risk mitigation strategies along with the effects of using Scrum methodology and the chosen technologies (Angular and .NetCore), the HireHub project can confidently proceed with its development, ensuring a user-friendly web application that facilitates seamless connections between job seekers and employers while mitigating potential risks and delivering a high-quality product.
 
+
+
+## Sprint2 Risk Management Table
+
+The following tables present a comprehensive risk management overview for various tasks involved in developing The HireHub. Each table identifies specific risks, their probability and severity levels, and outlines corresponding mitigation strategies to ensure a robust and secure development process.
+
+
+### Task: Create an account/register (For Employee and Student)
+
+| Risk                                 | Description                                              | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|--------------------------------------|----------------------------------------------------------|----------------|-------------|----------------------------------------------------------|
+| Inadequate user authentication       | Weak authentication mechanisms leading to data breaches | 🟨 Medium      | 🔴 High     | Implement robust encryption and secure authentication   |
+| Data validation issues               | Insufficient validation leading to data corruption      | 🟢 Low         | 🟨 Medium   | Implement strict input validation and error handling    |
+| Scalability challenges              | Difficulties in handling a large number of registrations| 🟢 Low         | 🔴 High     | Perform load testing and optimize the registration flow |
+| Database vulnerabilities            | Potential database vulnerabilities and data exposure    | 🟢 Low         | 🔴 High     | Implement secure database access and regular audits      |
+| User impersonation                  | Unauthorized users posing as others during registration | 🟢 Low         | 🔴 High     | Implement CAPTCHA or other anti-impersonation measures  |
+
+
+### Task: Login (For Employee and Student)
+
+| Risk                                 | Description                                              | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|--------------------------------------|----------------------------------------------------------|----------------|-------------|----------------------------------------------------------|
+| Brute-force attacks                  | Repeated login attempts to guess passwords             | 🟨 Medium      | 🔴 High     | Implement account lockouts and rate-limiting            |
+| Session management issues           | Vulnerabilities in session handling                     | 🟢 Low         | 🔴 High     | Use secure session management and tokens                |
+| Credential theft                     | Unauthorized users might gain access to accounts       | 🟢 Low         | 🔴 High     | Implement secure password storage and authentication    |
+| Cross-site scripting (XSS)          | Malicious code injection through login form            | 🟢 Low         | 🔴 High     | Input validation and output encoding                    |
+| Social engineering attacks           | Tricking users into revealing login credentials         | 🟢 Low         | 🔴 High     | Educate users about potential threats and phishing      |
+
+
+### Task: Browse candidates
+
+| Risk                                 | Description                                              | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|--------------------------------------|----------------------------------------------------------|----------------|-------------|----------------------------------------------------------|
+| Data leakage                        | Unauthorized access to candidate data                   | 🟨 Medium      | 🔴 High     | Implement role-based access controls and encryption     |
+| Inaccurate search results          | Search algorithm issues leading to incorrect matches   | 🟨 Medium      | 🟨 Medium   | Conduct thorough testing and adjust search parameters   |
+| Performance bottlenecks            | Slow response times during candidate searches           | 🟢 Low         | 🔴 High     | Optimize database queries and improve system scalability|
+| Unintuitive user interface          | Difficulty navigating and finding candidates            | 🟢 Low         | 🟨 Medium   | Conduct user testing and iterate based on feedback      |
+| Inappropriate content               | Inclusion of offensive or irrelevant content           | 🟢 Low         | 🔴 High     | Implement content moderation and reporting mechanisms   |
+
+
+### Task: Add job offers
+
+| Risk                                 | Description                                              | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|--------------------------------------|----------------------------------------------------------|----------------|-------------|----------------------------------------------------------|
+| Job posting inaccuracies            | Incorrect or misleading information in job offers       | 🟢 Low         | 🔴 High     | Establish a review process for job postings             |
+| Application overload                | Excessive applications for certain job offers           | 🟨 Medium      | 🔴 High     | Implement application limits and auto-closing           |
+| Employer unresponsiveness          | Employers not responding to candidate applications      | 🟢 Low         | 🟨 Medium   | Set up reminders for employers to respond to applicants  |
+| Technical glitches                  | Errors in the job posting functionality                 | 🟨 Medium      | 🔴 High     | Conduct thorough testing and monitor system performance |
+| Discriminatory job offers          | Violation of equal opportunity regulations              | 🟢 Low         | 🔴 High     | Educate employers about inclusive language and policies  |
+
+
+### Task: Create profile
+
+| Risk                                 | Description                                              | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|--------------------------------------|----------------------------------------------------------|----------------|-------------|----------------------------------------------------------|
+| Incomplete profiles                 | Users leaving essential profile fields blank            | 🟨 Medium      | 🟨 Medium   | Use user-friendly design and provide clear instructions  |
+| Privacy and data exposure          | Unintentional exposure of personal data                 | 🟨 Medium      | 🔴 High     | Offer granular privacy settings for user profiles       |
+| Profile duplication                 | Existence of duplicate profiles                          | 🟢 Low         | 🟨 Medium   | Implement algorithms to detect and merge duplicate profiles |
+| Media upload issues                 | Problems in uploading or displaying media files         | 🟢 Low         | 🟨 Medium   | Provide guidelines for media formats and conduct testing |
+| Fake or fraudulent profiles         | Misrepresentation of identity or qualifications        | 🟢 Low         | 🔴 High     | Implement verification processes for user profiles      |
+
