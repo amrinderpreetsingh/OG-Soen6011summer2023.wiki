@@ -88,3 +88,51 @@ The following tables present a comprehensive risk management overview for variou
 | Media upload issues                 | Problems in uploading or displaying media files         | 🟢 Low         | 🟨 Medium   | Provide guidelines for media formats and conduct testing |
 | Fake or fraudulent profiles         | Misrepresentation of identity or qualifications        | 🟢 Low         | 🔴 High     | Implement verification processes for user profiles      |
 
+
+## Sprint3 Risk Management Table
+
+
+## Tracking:
+
+### Task 8: Track Posts
+
+| Risk                                 | Description                                              | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|--------------------------------------|----------------------------------------------------------|----------------|-------------|----------------------------------------------------------|
+| Data Inaccuracy                           | Inaccurate tracking of employer posts               | 🟨 Medium      | 🟨 Medium   | Regularly update and verify job postings                |
+| Data Loss                            | Loss of tracked post data                                | 🟢 Low         | 🔴 High     | Implement data backup and recovery mechanisms          |
+| Privacy Concerns                     | Unauthorized access to tracked post data                 | 🟢 Low         | 🔴 High     | Strong access controls and encryption                   |
+
+### Task 9: Track Applications
+
+| Risk                | Description                                | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|---------------------|--------------------------------------------|-------------|----------|----------------------------------------------------------|
+| Application Loss    | Technical errors leading to data loss      | 🟢 Low         | 🔴 High     | Implement data synchronization and backup              |
+| Data Inconsistency  | Inconsistent application tracking data      | 🟨 Medium      | 🟨 Medium   | Regularly validate and update tracking data            |
+| Slow Processing     | Delayed application tracking                | 🟢 Low         | 🟢 Low      | Optimize application tracking system                   |
+
+## Admin:
+
+### Task 10: Manage Profiles
+
+| Risk                | Description                                | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|---------------------|--------------------------------------------|-------------|----------|----------------------------------------------------------|
+| Unauthorized Access | Unauthorized access to user profiles      | 🟨 Medium      | 🔴 High     | Strict user authentication and access controls         |
+| Data Leakage        | Accidental or intentional data leakage    | 🟢 Low         | 🔴 High     | Encrypt sensitive data and enforce data handling policies |
+| User Identity Theft | Stolen user profiles used for identity theft | 🟢 Low         | 🔴 High     | Implement multi-factor authentication                 |
+
+### Task 11: Manage Postings
+
+| Risk                | Description                                | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|---------------------|--------------------------------------------|-------------|----------|----------------------------------------------------------|
+| Posting Deletion    | Accidental or unauthorized deletion       | 🟢 Low         | 🟨 Medium   | Implement deletion confirmation and audit trails       |
+| Incorrect Tagging   | Incorrectly tagging job posts              | 🟨 Medium      | 🟨 Medium   | Implement post tagging validation                      |
+| Posting Duplication | Duplicate job posts creation               | 🟢 Low         | 🟢 Low      | Implement post duplication prevention                 |
+
+### Task 12: Manage Tracking
+
+| Risk                | Description                                | Probability 🔻 | Severity 🔺 | Mitigation Strategy                                      |
+|---------------------|--------------------------------------------|-------------|----------|----------------------------------------------------------|
+| Data Inconsistency  | Inconsistent tracking data                 | 🟨 Medium      | 🟨 Medium   | Regularly validate and update tracking data            |
+| System Glitches     | Technical issues in tracking system        |  🟢 Low         | 🔴 High     | Regular system maintenance and testing                |
+| User Error          | Manual errors in tracking data input       | 🟢 Low         | 🟨 Medium   | Implement data validation and error checks             |
+
